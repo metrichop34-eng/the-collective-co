@@ -832,9 +832,9 @@ function createCheckoutModal() {
 
     function getFeesForState(stateName) {
         if (stateName === "Lagos") {
-            return { serviceFee: 50, deliveryFee: 250 };
+            return { serviceFee: 150, deliveryFee: 250 };
         }
-        return { serviceFee: 100, deliveryFee: 500 };
+        return { serviceFee: 200, deliveryFee: 500 };
     }
 
     const defaultState = "Lagos";
